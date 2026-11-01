@@ -1,3 +1,4 @@
 
 
-htps://users.metropolia.fi/~isharanw/js-1-2/
+https://users.metropolia.fi/~isharanw/js-1-2/
+https://github.com/isharanwfi/WEB/tree/main/JS/.vscode/webdev-assignments/js-1-2
