@@ -10,3 +10,6 @@ https://github.com/isharanwfi/WEB/tree/main/JS/.vscode/webdev-assignments/js-3
 
 ## Completed exercises
 I completed assignments under JS module 3
+ 
+
+ **total point:27.25**
