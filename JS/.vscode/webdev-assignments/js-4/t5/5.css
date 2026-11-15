@@ -1,0 +1,11 @@
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 500px;
+}
+
+.card img {
+  max-width: 100%;
+}
