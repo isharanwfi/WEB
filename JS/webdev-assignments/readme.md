@@ -10,8 +10,7 @@ as the course material asks. Upload the module folders to users.metropolia.fi an
 - JS modules 1 and 2:   https://users.metropolia.fi/~isharanw/js-1-2/
 
 ## My links at github
-https://github.com/isharanwfi/WEB/tree/main/JS/.vscode/webdev-assignments/js-1-2
-
+https://github.com/isharanwfi/WEB/tree/main/JS/webdev-assignments/js-1-2
 <!-- metropolia:progress:start -->
 
 ## Completed exercises
